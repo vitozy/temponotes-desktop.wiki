@@ -1,3 +1,8 @@
 ## Szükséges a gépre
-* Java JRE
-* Internetkapcsolat
+* Java 8
+
+## Projekt függőségek és használt eszközök
+* Maven
+* JPA Hibernate
+* JavaFX
+* MySQL
