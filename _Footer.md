@@ -1,1 +1,1 @@
-Vincze Tamás Zoltán [vitamas.hu] (c) 2017
+Vincze Tamás Zoltán [vitamas.hu](http://vitamas.hu) (c) 2017
