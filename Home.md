@@ -1,4 +1,12 @@
-Welcome to the eNoteszAppPC wiki!
+Köszöntelek az eNotesz Desktop app wiki oldalán!
 
-* [Telepítési információk](Telepítési információk)
-* [Beadandó információk](Beadandó információk)
+### Néhány fontosabb leírás
+
+* [Telepítési információk](Telepítési-információk)
+* [Changelog - változtatások listája](Changelog)
+* [Segíteni szeretnél?](Közreműködés)
+
+### Néhány külső link
+
+* [Projekt weblap](https://enotesz.vitamas.hu)
+* [Fejlesztői weblap](http://vitamas.hu)
