@@ -1,3 +1,11 @@
+Code license: [Apache License 2.0](https://opensource.org/licenses/Apache-2.0)
+
+### Developers
+
+Vincze Tamás Zoltán<br>
+[www.vitamas.hu](http://www.vitamas.hu)<br>
+prog@vitamas.hu<br>
+
 ### Images and icon sources
 
 * Font Awesome iconset @ [fontawesome.io](http://fontawesome.io)
