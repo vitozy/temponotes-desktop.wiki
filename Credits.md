@@ -7,5 +7,5 @@
 
 ### Images from others
 
-* eNotesz green logo (app icon) by Freepik @ [flaticon.com - free icon](http://www.flaticon.com/free-icon/edit_32355#term=notebook&page;=1&position;=1)
-* eNotesz black-and-white logo (inside app) by Freepik @ [flaticon.com - free icon](http://www.flaticon.com/free-icon/note_60507#term=paper&page;=3&position;=81)
+* eNotesz green logo (app icon) by Freepik @ [flaticon.com - free icon](http://www.flaticon.com/free-icon/note_60507#term=paper&page;=3&position;=81)
+* eNotesz black-and-white logo (inside app) by Freepik @ [flaticon.com - free icon](http://www.flaticon.com/free-icon/edit_32355#term=notebook&page;=1&position;=1)
