@@ -1,0 +1,11 @@
+### Images and icon sources
+
+* Font Awesome iconset @ [fontawesome.io](http://fontawesome.io)
+* Ligature Symbols iconset @ [kudakurage.com/ligature_symbols](http://kudakurage.com/ligature_symbols/)
+* Fonts to PNG format @ [fa2png.io](http://fa2png.io)
+* Other icons from Freepik's FlatIcon website. @ [www.flaticon.com](http://flaticon.com)
+
+### Images from others
+
+* eNotesz green logo (app icon) by Freepik @ [flaticon.com - free icon](http://www.flaticon.com/free-icon/edit_32355#term=notebook&page;=1&position;=1)
+* eNotesz black-and-white logo (inside app) by Freepik @ [flaticon.com - free icon](http://www.flaticon.com/free-icon/note_60507#term=paper&page;=3&position;=81)
