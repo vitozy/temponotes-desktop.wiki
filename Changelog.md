@@ -1,4 +1,4 @@
-### 0.8.5 - 2017-05-08
+### 1.0-alpha2 - 2017-05-08
 
 #### Added
 * Credits
@@ -7,7 +7,7 @@
 #### Changed
 * Material icons instead of flaticon.com icons
 
-### 0.8 - 2017-05-05
+### 1.0-alpha1 - 2017-05-05
 
 #### Added
 * Organizing events and calendar
