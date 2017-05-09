@@ -1,9 +1,15 @@
-#### 1.0-alpha2
+### 0.8.5 - 2017-05-08
+
+#### Added
 * Credits
-* Material icons instead of flaticon.com icons
 * Login screen small buttons
 
-#### 1.0-alpha1
+#### Changed
+* Material icons instead of flaticon.com icons
+
+### 0.8 - 2017-05-05
+
+#### Added
 * Organizing events and calendar
 * Tasks and task lists
 * Account administration
