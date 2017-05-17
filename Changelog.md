@@ -13,11 +13,11 @@
 ### 1.0-alpha1 - 2017-05-05
 
 #### Added
-* Organizing events and calendar
-* Tasks and task lists
-* Account administration
-* Core utilities and other codes
-* Credits
+* Organizing events and calendar.
+* Tasks and task lists.
+* Account administration.
+* Core utilities and other codes.
+* Credits.
 
 #### Changed
-* Material icons instead of flaticon.com icons
+* Material icons instead of flaticon.com icons.
