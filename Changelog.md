@@ -1,3 +1,8 @@
+### 1.0 - 2017-05-21
+
+#### Added
+* Create delete account options.
+
 ### 1.0-alpha2 - 2017-05-18
 
 #### Fixed
