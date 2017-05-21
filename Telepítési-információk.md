@@ -1,8 +1,10 @@
 ## Szükséges a gépre
 * [Java 8 (vagy nagyobb)](https://java.com/en/download/) - a legtöbb gépen ez alapból rajta van
 * [Maven 3.x (a fejlesztéshez)](https://maven.apache.org/install.html)
-* Legalább 20 MB lemezterület
+* Legalább 20 MB lemezterület (Windows verzió függőségekkel ~85 MB)
 * Internetkapcsolat
+
+[Verzió információk és letöltés](https://github.com/vitozy/enotesz-desktop/releases/latest)
 
 ## Projekt függőségek és használt eszközök
 * Maven
