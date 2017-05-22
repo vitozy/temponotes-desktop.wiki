@@ -4,6 +4,8 @@ Ez a projekt a Debreceni Egyetem Informatika Kar 2016/17/2-es félévében indí
 
 tantárgyak félév végi önálló projekt részét képezi.
 
+**A projekt az 1.0 főverzió után hobbi projektként kerül továbbfejlesztésre.**
+
 A feladat elvégzése <b>Java</b> nyelven a következő tantárgyspecifikus módon kellett, hogy történjen:
 
 ### A Programozási környezetek beadandó követelményei
