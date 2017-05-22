@@ -13,4 +13,4 @@ Ha találtál egy hibát, akkor <b>issue</b> formájában benyújthatod, esetleg
 
 ### 📃 Szerzői jog
 
-Ha a projektben nem megfelelően jelzett szerzői jogvédett tartalmat találsz vagy a projekt kódjait nem a license szerint használja azt fel valaki, bártran jelezd issue vagy e-mail formában, és mindent megteszek a probléma megoldásáért.
+Ha a projektben nem megfelelően jelzett szerzői jogvédett tartalmat találsz vagy a projekt kódjait nem a license szerint használja azt fel valaki, bátran jelezd issue vagy e-mail formában, és mindent megteszek a probléma megoldásáért.
