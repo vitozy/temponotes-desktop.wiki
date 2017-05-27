@@ -1,4 +1,4 @@
-### 1.0.1 - 2017-05-27 [unrealised]
+### 1.0.1 - 2017-05-27 [unreleased]
 
 #### Fixed
 * Put missing alert into the "password-change" window. It should have showed when password mismatch.
