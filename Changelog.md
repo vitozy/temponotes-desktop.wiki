@@ -1,7 +1,15 @@
+### 1.0.1 - 2017-05-27 [unrealised]
+
+#### Fixed
+* Fixed missing alert on pass change error.
+
+#### Changed
+* Redesigned some window and added style to alert/dialog windows.
+
 ### 1.0 - 2017-05-21
 
 #### Added
-* Create delete account options.
+* Created delete account options.
 
 ### 1.0-alpha2 - 2017-05-18
 
