@@ -1,10 +1,10 @@
 ### 1.0.1 - 2017-05-27 [unrealised]
 
 #### Fixed
-* Fixed missing alert on pass change.
+* Put missing alert into the "password-change" window. It should have showed when password mismatch.
 
 #### Changed
-* Redesigned some window and added style to alert/dialog windows.
+* Redesigned some window and added style for alerts/dialogs (icon, button, etc).
 
 ### 1.0 - 2017-05-21
 
