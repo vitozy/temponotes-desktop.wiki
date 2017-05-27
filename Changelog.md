@@ -1,7 +1,7 @@
 ### 1.0.1 - 2017-05-27 [unrealised]
 
 #### Fixed
-* Fixed missing alert on pass change error.
+* Fixed missing alert on pass change.
 
 #### Changed
 * Redesigned some window and added style to alert/dialog windows.
