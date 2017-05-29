@@ -1,3 +1,10 @@
+### 1.0.2 - 2017-05-29 [unreleased]
+
+### Changed
+* Improved design and added new icons into the lists.
+* Code refactoring.
+
+
 ### 1.0.1 - 2017-05-27 [unreleased]
 
 #### Fixed
