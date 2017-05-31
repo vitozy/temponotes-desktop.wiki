@@ -4,6 +4,9 @@
 * Improved design and added new icons into the lists.
 * Code refactoring.
 
+### Fixed
+* Missing properties file after git clone and mvn package commands.
+* Some little bugs.
 
 ### 1.0.1 - 2017-05-27 [unreleased]
 
