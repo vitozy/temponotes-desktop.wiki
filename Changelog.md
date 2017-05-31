@@ -1,14 +1,14 @@
-### 1.0.2 - 2017-05-29 [unreleased]
+### 1.0.2 - 2017-05-29
 
-### Changed
+#### Changed
 * Improved design and added new icons into the lists.
 * Code refactoring.
 
-### Fixed
+#### Fixed
 * Missing properties file after git clone and mvn package commands.
 * Some little bugs.
 
-### 1.0.1 - 2017-05-27 [unreleased]
+### 1.0.1 - 2017-05-27
 
 #### Fixed
 * Put missing alert into the "password-change" window. It should have showed when password mismatch.
