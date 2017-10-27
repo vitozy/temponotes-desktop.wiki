@@ -1,4 +1,4 @@
-Köszöntelek az eNotesz Desktop app wiki oldalán!
+Köszöntelek az TempoNotes Desktop app wiki oldalán!
 
 ### Néhány fontosabb leírás
 
@@ -8,5 +8,5 @@ Köszöntelek az eNotesz Desktop app wiki oldalán!
 
 ### Néhány külső link
 
-* [Projekt weblap](https://enotesz.vitamas.hu)
+* [Projekt weblap](https://temponotes.hu)
 * [Fejlesztői weblap](http://vitamas.hu)
